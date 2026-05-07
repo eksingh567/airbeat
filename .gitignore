@@ -1,0 +1,67 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual environments
+venv/
+venv_py*/
+env/
+ENV/
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon?
+._*
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Exclude all contents of songs directory to keep the repository lightweight
+# Users should add their own stem-separated audio files (Vocals + Instrumental)
+songs/*
+!songs/.gitkeep
+!songs/MUSIC_SETUP.md
+
+# Audio cache
+*.cache
+*.tmp
+
+# Logs
+*.log
+
+# User-specific config (if we add it later)
+config.json
+user_settings.json
